@@ -547,7 +547,7 @@ recommendedPolicies:
   hostNamespacePolicy:
     module:
       repository: "kubewarden/policies/host-namespaces-psp"
-      tag: v1.1.14
+      tag: v1.1.15
     name: "no-host-namespace-sharing"
     settings:
       allow_host_ipc: false
